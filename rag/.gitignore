@@ -1,0 +1,78 @@
+# ==============================
+# Node Modules
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
+# Build / Output
+# ==============================
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# ==============================
+# Environment Variables (IMPORTANT for GenAI)
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# OS / Editor Files
+# ==============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==============================
+# Temporary Files
+# ==============================
+tmp/
+temp/
+.cache/
+*.tmp
+
+# ==============================
+# GenAI / ML Artifacts
+# ==============================
+models/
+checkpoints/
+embeddings/
+vector_store/
+*.bin
+*.onnx
+*.pt
+*.pth
+*.gguf
+
+# ==============================
+# Data Files (Optional – if storing datasets locally)
+# ==============================
+data/
+datasets/
+
+# ==============================
+# Test Output
+# ==============================
+jest-cache/
+.nyc_output/
+
+# ==============================
+# Package Manager Lock Files (Optional – choose one strategy)
+# ==============================
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
